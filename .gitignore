@@ -1,0 +1,22 @@
+# Secrets — never commit real tokens
+.env
+.env.*
+!.env.example
+
+# Session memory / logs (may contain conversation text)
+.remember/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Tool outputs / scratch
+design-audit/
+audit/
+*.repos.json
+*.brief.md
+*.local.md
+.DS_Store
